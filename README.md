@@ -1,5 +1,5 @@
 ### EX9 Preprocessing on Twitter Data using Rapidminer
-### DATE: 
+### DATE: 21-04-2026
 ### AIM: To implement preprocessing technique on Twitter Data using Rapidminer
 ### Description: 
 <div align = "justify">
@@ -27,4 +27,16 @@ for this purpose.
 
 ### Output:
 
+<img width="1701" height="1062" alt="732389492-1a13c290-65d5-4501-9324-31cfa191f606" src="https://github.com/user-attachments/assets/7217d9da-1b50-46e5-962a-5fe7456e55ae" />
+
+<img width="1702" height="1067" alt="732389623-eb2e6d83-a78c-4aba-96a2-68c573bcc3a3" src="https://github.com/user-attachments/assets/63093a8f-3494-4196-bf3b-abed637f4706" />
+
+<img width="1705" height="1070" alt="732389897-50d0cfb2-08e5-4efe-95ce-903d3e92443a" src="https://github.com/user-attachments/assets/05553d16-f947-4eea-8734-80c928c073a4" />
+
+
+
+
+
 ### Result:
+
+Thus, the preprocessing technique on Twitter Data using Rapidminer is implemented successfully
